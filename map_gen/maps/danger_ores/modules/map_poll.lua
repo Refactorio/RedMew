@@ -103,6 +103,7 @@ local maps = {
     { name = 'danger-ore-voronoi', display_name = 'Voronoi (organic cells)', mod_pack = mod_packs.danger_ore_normal, tags = {tags.regular} },
     { name = 'danger-ore-x-cross', display_name = 'X Cross (45 degrees)', mod_pack = mod_packs.danger_ore_normal, tags = {tags.regular} },
     --{ name = 'danger-ore-xmas-tree', display_name = 'Christmas Tree (triangle)', mod_pack = mod_packs.danger_ore_normal, tags = {tags.regular} },
+    { name = 'danger-ore-xmas-tree-2026', display_name = 'Christmas Tree 2026 (a decorated tree, spawn in its star)', mod_pack = mod_packs.danger_ore_normal, tags = {tags.regular} },
 }
 
 local function create_map_poll(server_tags)
