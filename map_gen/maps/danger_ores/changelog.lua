@@ -209,5 +209,6 @@ return [[
       - [DO:Mosaic] Added DO/Mosaic preset
 
   2026-12-23:
+      - [DO:Ugly Sweater] Added DO/Ugly Sweater preset, for Christmas
       - [DO:Christmas Tree 2026] Added DO/Christmas Tree 2026 preset, for Christmas
 ]]
