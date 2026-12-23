@@ -207,4 +207,7 @@ return [[
 
   2026-11-11:
       - [DO:Mosaic] Added DO/Mosaic preset
+
+  2026-12-23:
+      - [DO:Ugly Sweater] Added DO/Ugly Sweater preset, for Christmas
 ]]
